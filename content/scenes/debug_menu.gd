@@ -12,7 +12,6 @@ func _on_cross_button_pressed() -> void:
 
 func _ready() -> void:
     focus_before_created = get_focus_owner()
-    ._ready()
 
     if is_instance_valid(cross_button):
         cross_button.grab_focus()
